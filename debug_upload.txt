@@ -1,0 +1,8 @@
+Start Upload:
+Mime: video/mp4
+Original Path: uploads\02bf848abae2db233659beaddfac2952
+Renamed to: uploads\02bf848abae2db233659beaddfac2952.mp4
+Ext: mp4
+Upload Result Raw: {"name":"files/wk5q4pnjgy2n","mimeType":"video/mp4","sizeBytes":"4374225","createTime":"2026-01-13T17:57:02.186452Z","updateTime":"2026-01-13T17:57:02.186452Z","expirationTime":"2026-01-15T17:57:02.038130277Z","sha256Hash":"OThkMmVlNzdkYmUxZjMzNzIyNDYyMmI3Yzg4YmMyODlkZjNmYjEyMjYzYjQ5ZWE3MTFkMjE3ODVjMTU0NzhkMw==","uri":"https://generativelanguage.googleapis.com/v1beta/files/wk5q4pnjgy2n","state":"PROCESSING","source":"UPLOADED"}
+Upload Success: files/wk5q4pnjgy2n
+Processing Complete: https://generativelanguage.googleapis.com/v1beta/files/wk5q4pnjgy2n
